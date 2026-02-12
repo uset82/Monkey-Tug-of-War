@@ -1,0 +1,8 @@
+[build]
+  command = "echo 'Pre-built Flutter web app'"
+  publish = "build/web"
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
